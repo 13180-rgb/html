@@ -1,67 +1,25 @@
-
-<!DOCTYPE html>
-<html lang="th">
+<html>
 <head>
-    <metacharset="UTF-8">
+    <metacharset="windows-874">
     <title>การเชื่อมโยงเว็บเพจภายในเว็บไซต์</title>
-    <style>
-        body {
-            font-family: Tahoma, sans-serif;
-            background: #eaf2ff;
-            text-align: center;
-            padding: 30px;
-        }
-
-        h2 {
-            color: #174ea6;
-        }
-
-        .menu {
-            background: white;
-            max-width: 450px;
-            margin: auto;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 4px 12px #aaa;
-        }
-
-        a {
-            display: block;
-            background: #2878d0;
-            color: white;
-            text-decoration: none;
-            padding: 12px;
-            margin: 10px;
-            border-radius: 8px;
-        }
-
-        a:hover {
-            background: #174ea6;
-        }
-    </style>
 </head>
 <body>
-
-<div class="menu">
-    <h2>แบบฝึกหัดเรื่องการจัดการเว็บเพจ</h2>
-
-    <a href="25.html" target="_blank">2.5</a>
-    <a href="3.5wanchana.html" target="_blank">3.6</a>
-    <a href="3.6วันชนะ.html" target="_blank">4.13</a>
-    <a href="4.13วันชนะ.html" target="_blank">4.14</a>
-    <a href="4.14วันชนะ.html" target="_blank">4.15</a>
-    <a href="4.15 444.ini" target="_blank">4.16</a>
-    <a href="4.16 999999.ini" target="_blank">4.1</a>
-    <a href="6.11 วันชนะ.html" target="_blank">5.16</a>
-    <a href="6.2 mmm.html" target="_blank">5.5</a>
-    <a href="6.3 NNNN.html" target="_blank">5.9</a>
-    <a href="6.9 วันชนะ.html" target="_blank">6.11</a>
-    <a href="6_1วันชนะ 20.html" target="_blank">6.2</a>
-    <a href="6.3.html" target="_blank">6.3</a>
-    <a href="6.9ศุภชัย.html" target="_blank">6.9</a>
-    <a href="6.1ศุภชัย.html" target="_blank">6.1</a>
-
-</div>
+    แบบฝึกหัดเรื่องการจัดการเว็บเพจ<br>
+    <a href="25.html" target="_blank"> 3.5</a><br>
+    <a href="3.5 wanchana.html" target="_blank">3.6</a><br>
+    <a href="3.6 วันชนะ.html" target="_blank"> 4.13</a><br>
+    <a href="4.15 444.ini" target="_blank">4.14</a><br>
+    <a href="4.16 999999.html" target="_blank">4.15</a><br>
+    <a href="6.11 วันชนะ.html" target="_blank">4.16</a><br>
+    <a href="6.2 mmm.html" target="_blank">4.1</a><br>
+    <a href="6.3 NNNN.html" target="_blank">5.16</a><br>
+    <a href="6.9 วันชนะ.html" target="_blank">5.5</a><br>
+    <a href="6_1วันชนะ 20.html" target="_blank">5.9</a><br>
+    <a href="6.11ศุภชัย.html" target="_blank">6.11</a><br>
+    <a href="6.2.html" target="_blank"> 6.2</a><br>
+    <a href="6.3.html" target="_blank">6.3</a><br>
+    <a href="6.9ศุภชัย.html" target="_blank">6.9</a><br>
+    <a href="6_1ศุภชัย.html" target="_blank">6_1</a><br>
 
 </body>
 </html>
