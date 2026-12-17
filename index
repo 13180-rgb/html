@@ -1,1 +1,68 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>การเชื่อมโยงเว็บเพจภายในเว็บไซต์</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background: #eaf2ff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #174ea6;
+        }
+
+        .menu {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #aaa;
+        }
+
+        a {
+            display: block;
+            background: #2878d0;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        a:hover {
+            background: #174ea6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu">
+    <h2>แบบฝึกหัดเรื่องการจัดการเว็บเพจ</h2>
+
+    <a href="3.5supacahi.html" target="_blank">3.5</a>
+    <a href="3.6ศุภชัย.html" target="_blank">3.6</a>
+    <a href="4.13ศุภชัย.html" target="_blank">4.13</a>
+    <a href="4.14ศุภชัย.html" target="_blank">4.14</a>
+    <a href="4.15ศุภชัย.html" target="_blank">4.15</a>
+    <a href="4.16ศุภชัย.html" target="_blank">4.16</a>
+    <a href="4.1ศุภชัย.html" target="_blank">4.1</a>
+    <a href="5.16_cx.html" target="_blank">5.16</a>
+    <a href="5.5ศุภชัย.html" target="_blank">5.5</a>
+    <a href="5.9ศุภชัย.html" target="_blank">5.9</a>
+    <a href="6.11ศุภชัย.html" target="_blank">6.11</a>
+    <a href="6.2.html" target="_blank">6.2</a>
+    <a href="6.3.html" target="_blank">6.3</a>
+    <a href="6.9ศุภชัย.html" target="_blank">6.9</a>
+    <a href="6.1ศุภชัย.html" target="_blank">6.1</a>
+
+</div>
+
+</body>
+</html>
+
